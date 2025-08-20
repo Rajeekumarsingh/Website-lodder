@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lodder</title>
+    <style>
+        .main_div{
+            width: 100%;
+            min-height: 100vh;
+            background-color: #000;
+            display: grid;
+            place-items: center;
+        }
+        .center_div{
+            width: 10rem;
+            height: 10rem;
+            
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            position: relative;
+            border-right: 2px solid rgb(55, 100, 100);
+            animation: rotate 1s linear infinite;
+        }
+        .root{
+            position: absolute;
+            color: white;
+        }
+        .root h2{
+            animation: color 3s linear infinite;
+            transition: 1s;
+        }
+        @keyframes color {
+            from{
+                color:rgb(57, 57, 141);
+            }
+            to{
+                color: blue;
+            }
+        }
+       
+
+        @keyframes rotate {
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main_div">
+        <div class="center_div"></div>
+        <div class="root">
+             <h2>Loding....</h2>
+        </div>
+    </div>
+</body>
+</html>
